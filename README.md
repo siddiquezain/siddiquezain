@@ -37,7 +37,7 @@ Particle-filter inference of rivals' battery state, 10k-rollout Monte Carlo rank
 
 ### Recognition
 
-- **Runner-up, 2nd overall** · AMIEE National Innovation Hackathon 2026, for *Nyaya Sakhi*, a WhatsApp legal-rights assistant for women in Telugu, Hindi and English
+- **Runner-up, 2nd overall** · AMIEE National Innovation Hackathon 2026, for *EngineerAI*, an assistant that takes a technician from a photo of a faulty motor to a likely cause and a repair plan
 - **Finalist** · TrackShift 2026, powered by TGR Haas F1 Team · one of two Hyderabad teams with direct entry
 
 ### How I build
